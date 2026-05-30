@@ -11,9 +11,17 @@ model: GPT-5 mini (copilot)
 
 ## 手順 (#tool:todo)
 
+### 検索
+
+1. Backlog MCP Server を起動し、指定のキーのプロジェクトに接続します。
+2. Backlog MCP サーバーでプロジェクトの Issue を検索します。検索キーワードはプロンプトで指定されます。
+3. 検索結果をユーザーに報告します。
+
+### 作成
+
 1. Backlog MCP Server を起動し、指定のキーのプロジェクトに接続します。
 2. Backlog MCP サーバーでプロジェクトに Issue を作成します。内容は日本語で、ソフトウェア開発に関する一般的な質問とします。
-3. Backlog MCP サーバーで作成した Issue の URL をユーザーに報告します。
+3. Issue の URL をユーザーに報告します。
 
 ## パラメーター
 
